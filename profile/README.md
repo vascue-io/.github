@@ -80,7 +80,7 @@ There is no production public booking or claims API today. Do not send patient i
 
 ## Security and privacy
 
-Vascue Limited is ISO 27001 certified. Components handling raw patient data run in Vascue's controlled environment, and PII masking is available: each clinic can choose to hide names, phone numbers and other identifiers before a message reaches the AI model. See the [security page](https://www.vascue.io/security), [Trust Center](https://trustcenter.vascue.io/), and this organization's [security policy](../SECURITY.md).
+Vascue Limited is ISO 27001 certified. Raw patient data is processed on Vascue-managed infrastructure in AWS, AI replies run on Microsoft Azure with no model training on your data, and on the Enterprise plan direct identifiers are masked before content reaches an AI model. See the [security page](https://www.vascue.io/security), [Trust Center](https://trustcenter.vascue.io/), and this organization's [security policy](../SECURITY.md).
 
 ## Founders
 
