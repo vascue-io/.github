@@ -80,12 +80,12 @@ There is no production public booking or claims API today. Do not send patient i
 
 ## Security and privacy
 
-Vascue Limited is ISO 27001 certified. Raw patient data is processed on Vascue-managed infrastructure in AWS, AI replies run on Microsoft Azure with no model training on your data, and on the Enterprise plan direct identifiers are masked before content reaches an AI model. See the [security page](https://www.vascue.io/security), [Trust Center](https://trustcenter.vascue.io/), and this organization's [security policy](../SECURITY.md).
+Vascue Limited is ISO 27001 certified. Raw patient data is processed on Vascue-managed cloud infrastructure, AI model providers don't train on your data, and on the Enterprise plan direct identifiers are masked before content reaches an AI model. See the [security page](https://www.vascue.io/security), [Trust Center](https://trustcenter.vascue.io/), and this organization's [security policy](../SECURITY.md).
 
 ## Founders
 
 - **Calvin Tang, CEO.** Former radiographer at St. Paul's Hospital, ex-SCMP engineer, and former Senior Project Manager at Animoca Brands.
-- **Michael Fung, CTO.** Former Hong Kong Hospital Authority technologist, AWS-certified with 10 years in IT, and co-founder of Tecky Academy.
+- **Michael Fung, CTO.** Former Hong Kong Hospital Authority technologist with 10 years in IT, and co-founder of Tecky Academy.
 
 ## Partnerships
 
