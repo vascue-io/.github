@@ -76,7 +76,7 @@ There is no production public booking or claims API today. Do not send patient i
 - [Physiotherapy clinics](https://www.vascue.io/solutions/physiotherapy): Vascue Front Desk plus claims automation; Cliniko is the first connected source for Vascue Claims
 - [Hospitals and departments](https://www.vascue.io/solutions/hospitals): patient communication and operations automation on privacy-first architecture
 - [Allied health](https://www.vascue.io/solutions/allied-health): operational support for multidisciplinary practices
-- [Cliniko](https://www.vascue.io/cliniko) and [Nookal](https://www.vascue.io/nookal) practices: Vascue Front Desk with two-way booking sync
+- [Cliniko](https://www.vascue.io/cliniko), [Nookal](https://www.vascue.io/nookal) and PracticeHub practices: Vascue Front Desk with two-way booking sync
 
 ## Security and privacy
 

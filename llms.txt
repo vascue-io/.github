@@ -38,7 +38,7 @@ Vascue does not make clinical decisions, determine coverage, promise reimburseme
 
 ## Key capabilities
 
-- Books into the practice management system the clinic already uses: two-way sync with Cliniko and Nookal today, and Vascue can connect to any other system. Built-in Vascue calendar for clinics without one. Two-way sync with Google Calendar.
+- Books into the practice management system the clinic already uses: two-way sync with Cliniko, Nookal and PracticeHub today, and Vascue can connect to any other system. Built-in Vascue calendar for clinics without one. Two-way sync with Google Calendar.
 - Outbound follow-up and rebooking (coming next): personalised suggestions from chat history and PMS data, approved by staff before sending on the clinic's WhatsApp number
 - Per-clinic workflow engine, configured through Vascue's MCP server; setup is quick
 
